@@ -1,5 +1,7 @@
 # The heavy-traffic diffusion limit of symmetric queues
 
+Zenodo: [doi:10.5281/zenodo.24069880](https://doi.org/10.5281/zenodo.24069880) (all versions).
+
 Yitzchak Shmalo
 
 This repository contains the paper and the computations for the following result. Consider an M/G/1 queue under a symmetric service discipline in Kelly's sense: at queue length n the job in position i receives the fraction gamma(n,i) of the server, and an arriving job joins position i with probability gamma(n+1,i). Let the service requirement B satisfy E B^2 < infinity, let r(1 - lambda_r E B) tend to beta, and start the queue empty. Then for every symmetric discipline
